@@ -16,6 +16,8 @@ __pycache__/
 *.keras
 *.pkl
 logs/
+# ...except the model the Streamlit app needs at runtime
+!simpleRnn/simple_rnn_imdb.keras
 
 # Secrets
 .env
