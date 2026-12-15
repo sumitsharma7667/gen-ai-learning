@@ -1,0 +1,11 @@
+{
+    "python.defaultInterpreterPath": "${workspaceFolder}\\myenv1\\Scripts\\python.exe",
+    "python.terminal.activateEnvironment": true,
+    "python.terminal.activateEnvInCurrentTerminal": true,
+    // Make plain `python` / `pip` in this project's terminals always use myenv1,
+    // even if automatic activation doesn't run.
+    "terminal.integrated.env.windows": {
+        "VIRTUAL_ENV": "${workspaceFolder}\\myenv1",
+        "PATH": "${workspaceFolder}\\myenv1\\Scripts;${env:PATH}"
+    }
+}
