@@ -73,3 +73,4 @@ for review, prob in zip(reviews, probs):
     print(f"Review: {review}")
     print(f"Probability (Positive): {score:.4f} -> {sentiment}\n")
 
+model.save("simple_rnn_imdb.keras")
