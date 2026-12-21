@@ -6,3 +6,15 @@ numpy==2.5.5
 tensorflow==2.22.0
 tensorboard==2.22.0
 streamlit==1.68.0
+
+# LangChain (langchain/ folder)
+python-dotenv==1.2.4
+langchain==1.7.1
+langchain-core==1.9.6
+langchain-classic==1.1.0
+langchain-community==0.4.2
+langchain-text-splitters==1.2.0
+langchain-openai==1.8.11
+langchain-ollama==1.2.0
+faiss-cpu==1.16.1
+beautifulsoup4==4.15.0
