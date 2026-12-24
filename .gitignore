@@ -16,6 +16,8 @@ __pycache__/
 *.keras
 *.pkl
 logs/
+# Local vector databases (rebuilt by running the scripts)
+chroma_rag_db/
 # ...except the model the Streamlit app needs at runtime
 !simpleRnn/simple_rnn_imdb.keras
 
