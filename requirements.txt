@@ -22,3 +22,9 @@ beautifulsoup4==4.15.0
 
 # Groq
 langchain-groq==1.2.1
+
+# HuggingFace embeddings (CPU-only torch, chhota install)
+--extra-index-url https://download.pytorch.org/whl/cpu
+langchain-huggingface==1.3.0
+sentence-transformers==6.3.0
+torch==2.16.0+cpu
